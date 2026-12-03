@@ -19,7 +19,7 @@ export const projects: Project[] = [
     title: "Rosas Syateljé",
     summary: "A completed website I built for a sewing studio in Lysekil, presenting clothing repairs, alterations, and tailoring services.",
     description: "I built the website for Rosas Syateljé in Lysekil. It introduces the studio and its services, including clothing repairs, alterations, and tailoring. Visitors can find information about Rosa, opening hours, contact details, and directions to the studio. The website is completed and live.",
-    tags: [],
+    tags: ["JavaScript", "HTML", "TypeScript"],
     category: "Business website",
     status: "complete",
     liveUrl: "https://www.rosassyatelje.se/",
@@ -77,7 +77,7 @@ export const projects: Project[] = [
     summary:
         "A shared note app, where we can keep up with our todos together. Need to add something to the grocery list that the other can see? Here you go.",
     description: "A fullstack app where members can share their reminders and notes together. Add notes, todos and set reminders for them. The backend uses Rust, with an Expo and React Native frontend, gRPC for synchronisation, and PostgreSQL for the database.",
-    tags: ["Rust", "Expo", "React Native", "gRPC", "PostgreSQL"],
+    tags: ["TypeScript", "Rust", "JavaScript", "Kotlin", "Shell", "Python"],
     status: "in-progress",
   },
   {
